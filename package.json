@@ -1,0 +1,13 @@
+{
+  "name": "testcontainers-demo",
+  "module": "index.ts",
+  "devDependencies": {
+    "@testcontainers/redis": "^11.11.0",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "private": true,
+  "type": "module"
+}
