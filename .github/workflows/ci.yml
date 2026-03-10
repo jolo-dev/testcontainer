@@ -21,9 +21,6 @@ jobs:
         run: bun install
 
       - name: Run tests
-        env:
-          TESTCONTAINERS_REUSE_ENABLE: true
-          RYUK_DISABLED: true
         run: bun test
 
       - name: Deploy
