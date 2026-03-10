@@ -8,7 +8,7 @@ describe("Redis", () => {
   let redisClient: RedisClient;
 
   beforeAll(async () => {
-    container = await new RedisContainer("redis:8").start();
+    container = await new RedisContainer("redis:7").start();
     const connectionUrl = container.getConnectionUrl();
 
     redisClient = new RedisClient(connectionUrl);
